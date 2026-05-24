@@ -1,1 +1,0 @@
-# harumanis-simulation
